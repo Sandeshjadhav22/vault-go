@@ -1,0 +1,23 @@
+# Env files
+.env
+
+# Binaries
+*.exe
+*.out
+*.bin
+
+# Go build artifacts
+/bin/
+/build/
+
+# Go cache
+/pkg/mod/
+/pkg/sumdb/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
